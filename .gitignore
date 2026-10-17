@@ -1,0 +1,9 @@
+# Simulink / Simscape
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.slx.r20*
+# OS
+Thumbs.db
+desktop.ini
